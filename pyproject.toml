@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "packdelta"
+description = "See what a Modrinth pack update changes on clients and servers."
+version = "0.1.0"
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+packdelta = "packdelta:main"
+
+[tool.setuptools]
+py-modules = ["packdelta"]

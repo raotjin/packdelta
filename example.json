@@ -1,0 +1,35 @@
+{
+  "dependencies": {},
+  "files": [
+    {
+      "side": "client",
+      "path": "mods/ocean.jar",
+      "changes": [
+        "policy"
+      ],
+      "before": [
+        "required",
+        "manifest"
+      ],
+      "after": [
+        "optional",
+        "manifest"
+      ]
+    },
+    {
+      "side": "server",
+      "path": "config/game.cfg",
+      "changes": [
+        "content"
+      ],
+      "before": [
+        "required",
+        "server-overrides"
+      ],
+      "after": [
+        "required",
+        "server-overrides"
+      ]
+    }
+  ]
+}
